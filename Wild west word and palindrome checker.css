@@ -1,0 +1,85 @@
+/* Isabela Teck's put it all together - Wild West style */
+
+body {
+  font-family: 'Special Elite', monospace;
+  background-color: #f4e2d8;
+  color: #4b2e1e;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #deb887;
+  padding: 50px;
+  text-align: center;
+  border: 20px solid transparent;
+  border-image: url("Rope border.png") 30 round;
+  font-family: 'Special Elite', monospace;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+/* Background cactus in main */
+main {
+  padding: 30px;
+  padding-right: 140px; /* make room for cactus */
+  max-width: 800px;
+  margin: 40px auto 0 auto;
+  background-color: #fff8f0;
+  border: 2px dashed #8b4513;
+  border-radius: 10px;
+
+  /* 🌵 Background cactus */
+  background-image: url("cactus.png");
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: 100px auto;
+}
+
+label, input, button {
+  display: block;
+  margin: 10px 0;
+  font-size: 1.2em;
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #8b4513;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #cd853f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #a0522d;
+}
+
+.main-box {
+  display: flex;
+  align-items: flex-start;
+  background-color: #fff0e0;
+  border: 3px solid #8b4513;
+  border-radius: 10px;
+  padding: 20px;
+  gap: 15px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+#palindromeForm, #results {
+  flex: 1;
+}
+
